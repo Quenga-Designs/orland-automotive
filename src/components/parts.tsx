@@ -90,7 +90,7 @@ export function PackageBoard() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm text-white/85">{boardPrices.note}</p>
+        <p className="mt-4 text-base text-white/85">{boardPrices.note}</p>
         <a href={business.phoneHref} className="btn btn-sign mt-5">
           Call {business.phone} for today&rsquo;s price
         </a>
@@ -107,7 +107,7 @@ export function ReviewGrid({ limit = reviews.length }: { limit?: number }) {
           {/* Yelp is 5.0 across all 10 reviews, so every Yelp quote is 5 stars; Google raters weren't verified individually. */}
           {r.platform === "Yelp" ? <Stars /> : <span className="text-xs font-bold tracking-wide text-ink/70 uppercase">Google review</span>}
           <blockquote className="mt-3 flex-1 leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
-          <p className="mt-3 flex flex-wrap items-center gap-x-2 text-sm">
+          <p className="mt-3 flex flex-wrap items-center gap-x-2 text-base">
             <span className="font-bold">{r.name}</span>
             <span className="text-ink/80">
               <a href={r.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 min-w-11 items-center underline underline-offset-2">
@@ -125,7 +125,7 @@ export function Framed({ photo, sizes, priority = false, className = "" }: { pho
   return (
     <figure className={`overflow-hidden rounded-xl bg-white p-2 shadow-[0_20px_36px_-26px_rgba(0,0,0,0.7)] ${className}`}>
       <Image src={photo.src} alt={photo.alt} width={photo.w} height={photo.h} sizes={sizes} priority={priority} className="h-auto w-full rounded-lg" />
-      <figcaption className="px-1 pt-2 text-xs text-ink/80">{photo.caption}</figcaption>
+      <figcaption className="px-1 pt-2 text-sm text-ink/80">{photo.caption}</figcaption>
     </figure>
   );
 }

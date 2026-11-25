@@ -87,7 +87,7 @@ export default function HomePage() {
               {services.map((g) => (
                 <li key={g.group} className="rounded-xl bg-asphalt p-4">
                   <h3 className="font-block text-xl tracking-wide text-wall">{g.group.toUpperCase()}</h3>
-                  <p className="mt-1 text-sm">{g.items.slice(0, 3).join(" · ")}{g.items.length > 3 ? " …" : ""}</p>
+                  <p className="mt-1 text-base">{g.items.slice(0, 3).join(" · ")}{g.items.length > 3 ? " …" : ""}</p>
                 </li>
               ))}
             </ul>
@@ -127,7 +127,7 @@ export default function HomePage() {
                 </div>
               ))}
             </dl>
-            <p className="mt-3 max-w-sm text-sm text-sign/90" style={{ textShadow: "none" }}>
+            <p className="mt-3 max-w-sm text-base text-sign/90" style={{ textShadow: "none" }}>
               {hoursNote}
             </p>
             <div className="mt-6 flex flex-wrap gap-3" style={{ textShadow: "none" }}>

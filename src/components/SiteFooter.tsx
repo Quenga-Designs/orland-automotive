@@ -14,7 +14,7 @@ export function SiteFooter() {
           <p className="font-script text-4xl leading-none">Orland Automotive</p>
           <p className="font-block text-3xl tracking-wide">OIL &amp; LUBE</p>
         </div>
-        <div className="text-sm leading-relaxed">
+        <div className="text-base leading-relaxed">
           <p className="font-bold">
             {business.address.line1}, {business.address.city}, {business.address.state} {business.address.zip}
           </p>
@@ -32,7 +32,7 @@ export function SiteFooter() {
         <ul className="flex flex-wrap content-start gap-2">
           {links.map((l) => (
             <li key={l.label}>
-              <a href={l.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-md bg-black/25 px-4 text-sm font-bold hover:bg-black/40">
+              <a href={l.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-md bg-black/25 px-4 text-base font-bold hover:bg-black/40">
                 {l.label}
               </a>
             </li>
@@ -40,18 +40,20 @@ export function SiteFooter() {
         </ul>
       </div>
       <div className="bg-wall-deep">
-        <div className="mx-auto max-w-6xl space-y-2 px-4 py-5 text-xs leading-relaxed text-sign/85 sm:px-6">
+        <div className="mx-auto max-w-6xl space-y-2 px-4 py-5 text-base leading-relaxed text-sign/85 sm:px-6">
           <p>Photos: Orland Automotive and its customers, on Facebook and Yelp. Reviews from Yelp and Google.</p>
           <p>
             Concept demo by{" "}
-            <a href="https://quengadesigns.dev/demo?from=orland-automotive" target="_blank" rel="noopener" className="font-bold text-sky underline underline-offset-4">
-              Quenga Designs
-            </a>{" "}
+            <span className="whitespace-nowrap">
+              <a href="https://quengadesigns.dev/demo?from=orland-automotive" target="_blank" rel="noopener" className="inline-flex min-h-11 items-center font-bold text-sky underline underline-offset-4">
+                Quenga Designs
+              </a>
+            </span>{" "}
             (unsolicited), not Orland Automotive Oil &amp; Lube&rsquo;s official website and not affiliated with or endorsed by the shop.
           </p>
         </div>
       </div>
-      <p className="mx-auto max-w-6xl px-5 pb-6 text-xs opacity-80 sm:pb-6">Sample site by Quenga Designs. Photos are from Orland Automotive Oil & Lube&apos;s public pages and will be removed on request.</p>
+      <p className="mx-auto max-w-6xl px-5 pb-6 text-base opacity-80 sm:pb-6">Sample site by Quenga Designs. Photos are from Orland Automotive Oil & Lube&apos;s public pages and will be removed on request.</p>
     </footer>
   );
 }

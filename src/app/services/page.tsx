@@ -40,7 +40,7 @@ export default function ServicesPage() {
             </div>
           ))}
         </div>
-        <div className="mx-auto mt-6 flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 text-sm text-ink/80">
+        <div className="mx-auto mt-6 flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 text-base text-ink/80">
           <p>Repair pricing depends on the job. Call for a quote.</p>
           <a href={business.phoneHref} className="btn btn-tab">
             Call {business.phone}
@@ -51,8 +51,8 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-6xl">
           <PackageBoard />
           <div className="mt-10 grid items-start gap-6 md:grid-cols-2">
-            <Framed photo={photos.engine} sizes="(min-width: 768px) 360px, 92vw" />
-            <Framed photo={photos.openDay} sizes="(min-width: 768px) 360px, 92vw" />
+            <Framed photo={photos.engine} sizes="(min-width: 1200px) 600px, (min-width: 768px) 50vw, 92vw" />
+            <Framed photo={photos.openDay} sizes="(min-width: 1200px) 600px, (min-width: 768px) 50vw, 92vw" />
           </div>
         </div>
       </section>
