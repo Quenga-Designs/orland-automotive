@@ -65,11 +65,13 @@ export default function HomePage() {
       {/* Package */}
       <section id="package" aria-labelledby="package-title" className="scroll-mt-16 px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
-          <p className="font-script text-3xl text-wall">the performance package</p>
-          <h2 id="package-title" className="font-block text-5xl tracking-wide sm:text-6xl">EVERY OIL CHANGE</h2>
-          <p className="mt-2 max-w-2xl text-lg text-ink/85">
-            &ldquo;{theirWords.yelp}&rdquo;
-          </p>
+          <div className="px-6 sm:px-10">
+            <p className="font-script text-3xl text-wall">the performance package</p>
+            <h2 id="package-title" className="font-block text-5xl tracking-wide sm:text-6xl">EVERY OIL CHANGE</h2>
+            <p className="mt-2 max-w-2xl text-lg text-ink/85">
+              &ldquo;{theirWords.yelp}&rdquo;
+            </p>
+          </div>
           <div className="mt-8">
             <PackageBoard />
           </div>
@@ -102,8 +104,10 @@ export default function HomePage() {
       {/* Reviews */}
       <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-16 px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
-          <p className="font-script text-3xl text-wall">ask for Justin</p>
-          <h2 id="reviews-title" className="font-block text-5xl tracking-wide sm:text-6xl">WHAT ORLAND SAYS</h2>
+          <div className="px-6">
+            <p className="font-script text-3xl text-wall">ask for Justin</p>
+            <h2 id="reviews-title" className="font-block text-5xl tracking-wide sm:text-6xl">WHAT ORLAND SAYS</h2>
+          </div>
           <div className="mt-8">
             <ReviewGrid />
           </div>

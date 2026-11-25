@@ -9,7 +9,7 @@ const links = [
 export function SiteFooter() {
   return (
     <footer className="brick text-sign">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-3">
+      <div className="mx-auto grid max-w-[75rem] gap-8 px-4 py-12 sm:px-6 md:grid-cols-3">
         <div className="painted">
           <p className="font-script text-4xl leading-none">Orland Automotive</p>
           <p className="font-block text-3xl tracking-wide">OIL &amp; LUBE</p>
@@ -40,7 +40,7 @@ export function SiteFooter() {
         </ul>
       </div>
       <div className="bg-wall-deep">
-        <div className="mx-auto max-w-6xl space-y-2 px-4 py-5 text-base leading-relaxed text-sign/85 sm:px-6">
+        <div className="mx-auto max-w-[75rem] space-y-2 px-4 py-5 text-base leading-relaxed text-sign/85 sm:px-6">
           <p>Photos: Orland Automotive and its customers, on Facebook and Yelp. Reviews from Yelp and Google.</p>
           <p>
             Concept demo by{" "}
@@ -53,7 +53,7 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
-      <p className="mx-auto max-w-6xl px-5 pb-6 text-base opacity-80 sm:pb-6">Sample site by Quenga Designs. Photos are from Orland Automotive Oil & Lube&apos;s public pages and will be removed on request.</p>
+      <p className="mx-auto max-w-[75rem] px-4 pb-6 text-base leading-relaxed opacity-80 sm:px-6">Sample site by Quenga Designs. Photos are from Orland Automotive Oil & Lube&apos;s public pages and will be removed on request.</p>
     </footer>
   );
 }

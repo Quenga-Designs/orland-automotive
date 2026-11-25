@@ -43,7 +43,7 @@ function Column({ icon, title, items }: { icon: React.ReactNode; title: string; 
         </span>
         {title}
       </p>
-      <ul className="mt-4 space-y-1.5 pl-2">
+      <ul className="mt-4 space-y-1.5">
         {items.map((i) => (
           <li key={i} className="flex gap-2">
             <span aria-hidden="true" className="text-tab">▸</span>
@@ -82,7 +82,7 @@ export function PackageBoard() {
       </div>
       <div className="mt-10 border-t-2 border-tab-deep pt-8">
         <p className="font-block text-2xl tracking-wide text-sign">Pick your oil</p>
-        <ul className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
+        <ul className="mt-4 grid grid-cols-2 gap-x-8 gap-y-3 lg:grid-cols-4">
           {boardPrices.tiers.map((t) => (
             <li key={t} className="overflow-hidden rounded-lg bg-white text-center text-ink">
               <p className="bg-tab-deep px-2 py-2 text-sm font-bold text-white">{t}</p>
@@ -105,7 +105,10 @@ export function ReviewGrid({ limit = reviews.length }: { limit?: number }) {
       {reviews.slice(0, limit).map((r) => (
         <li key={r.name} className="flex flex-col rounded-xl bg-white p-6 ring-1 ring-line">
           {/* Yelp is 5.0 across all 10 reviews, so every Yelp quote is 5 stars; Google raters weren't verified individually. */}
-          {r.platform === "Yelp" ? <Stars /> : <span className="text-xs font-bold tracking-wide text-ink/70 uppercase">Google review</span>}
+          <div className="flex min-h-6 items-center justify-between gap-3">
+            <span className="text-xs font-bold tracking-wide text-ink/70 uppercase">{r.platform} review</span>
+            {r.platform === "Yelp" ? <Stars /> : null}
+          </div>
           <blockquote className="mt-3 flex-1 leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
           <p className="mt-3 flex flex-wrap items-center gap-x-2 text-base">
             <span className="font-bold">{r.name}</span>
